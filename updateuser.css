@@ -1,0 +1,229 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #444;
+}
+
+.container
+{
+    position:relative;
+    width: 100vw;
+    height: 100vh;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.3),0 6px 20px 0 rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    justify-content: center;
+}
+
+#pwd_err{
+    color: red;
+}
+
+.error-msg{
+    color: red;
+}
+
+
+
+
+form
+{
+    display: flex;
+   
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+    min-width: 240px;
+   
+}
+
+
+
+
+
+
+.sign-up-form form .error-msg{
+    margin: 10px 0;
+    display: block;
+    background-color: crimson;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 20px;
+    padding:10px;
+}
+
+.title
+{
+    font-size: 35px;
+    color: #a5a5a5;
+    margin-bottom: 10px;
+}
+
+.input-field
+{
+    width: 100%;
+    height: 50px;
+    background: #f0f0f0;
+    margin: 10px 0;
+    border: 2px solid #a5a5a5;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.input-field i
+{
+    flex: 1;
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+
+}
+
+.input-field input
+{
+    flex: 5;
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 18px;
+    font-weight: 600;
+    color: #444;   
+}
+
+.input-field select
+{
+    flex: 5;
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 18px;
+    font-weight: 600;
+    color: #444;   
+}
+
+
+.btn
+{
+    width: 150px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    background: #a5a5a5;
+    color: #fff;
+    font-weight: 600;
+    margin: 10px 0;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.btn:hover
+{
+    background: #000000;
+}
+
+.social-text
+{
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.social-media
+{
+    display: flex;
+    justify-content: center;
+}
+
+.social-icon
+{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #444;
+    border: 1px solid #444;
+    border-radius: 50px;
+    margin: 0 5px;
+}
+
+a
+{
+    text-decoration: none;
+}
+
+.social-icon:hover
+{
+    color: #acc5c5;
+    border-color: #a5a5a5;
+}
+
+
+
+
+
+
+
+
+
+.account-text
+{
+    display: none;
+}
+
+
+/*Responsive*/
+
+@media (max-width:779px)
+{
+    .container
+    {
+        width: 100vw;
+        height: 100vh;
+    }
+}
+
+@media (max-width:635px){
+    
+    form
+    {
+        width: 100%;
+    }
+
+    form.sign-up-form
+    {
+        display: none;
+    }
+    
+   
+    .account-text
+    {
+    display: initial;
+    margin-top: 30px;
+    }
+}
+
+@media (max-width:320px)
+{
+    form
+    {
+        width: 90%;
+    }
+}
